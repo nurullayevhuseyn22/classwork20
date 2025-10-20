@@ -1,0 +1,14 @@
+C:\Users\morning\Desktop\temparatur\bin\Debug\net8.0\temparatur.exe
+C:\Users\morning\Desktop\temparatur\bin\Debug\net8.0\temparatur.deps.json
+C:\Users\morning\Desktop\temparatur\bin\Debug\net8.0\temparatur.runtimeconfig.json
+C:\Users\morning\Desktop\temparatur\bin\Debug\net8.0\temparatur.dll
+C:\Users\morning\Desktop\temparatur\bin\Debug\net8.0\temparatur.pdb
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.AssemblyInfoInputs.cache
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.AssemblyInfo.cs
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.csproj.CoreCompileInputs.cache
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.dll
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\refint\temparatur.dll
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.pdb
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\temparatur.genruntimeconfig.cache
+C:\Users\morning\Desktop\temparatur\obj\Debug\net8.0\ref\temparatur.dll
